@@ -2756,7 +2756,4559 @@ day-2:
     - starting-point: ygbv....
       waypoint-to-find: r
       steps-to-waypoint: 4
-    - starting-point: oygb....
-      waypoint-to-find: J
-      steps-to-waypoint: -1
     final-answer: 3228
+  part-2:
+    question: Optimise the robot instructions
+    show-your-working:
+      totals_for_each_instruction:
+        y: 212
+        r: 280
+        v: 134
+        g: 153
+        o: 129
+      loop_1:
+        starting_instruction: r
+        total_for_r: 280
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_2:
+        starting_instruction: r
+        total_for_r: 279
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_3:
+        starting_instruction: r
+        total_for_r: 278
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_4:
+        starting_instruction: r
+        total_for_r: 277
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_5:
+        starting_instruction: r
+        total_for_r: 276
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_6:
+        starting_instruction: r
+        total_for_r: 275
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_7:
+        starting_instruction: r
+        total_for_r: 274
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_8:
+        starting_instruction: r
+        total_for_r: 273
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_9:
+        starting_instruction: r
+        total_for_r: 272
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_10:
+        starting_instruction: r
+        total_for_r: 271
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_11:
+        starting_instruction: r
+        total_for_r: 270
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_12:
+        starting_instruction: r
+        total_for_r: 269
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_13:
+        starting_instruction: r
+        total_for_r: 268
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_14:
+        starting_instruction: r
+        total_for_r: 267
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_15:
+        starting_instruction: r
+        total_for_r: 266
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_16:
+        starting_instruction: r
+        total_for_r: 265
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_17:
+        starting_instruction: r
+        total_for_r: 264
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_18:
+        starting_instruction: r
+        total_for_r: 263
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_19:
+        starting_instruction: r
+        total_for_r: 262
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_20:
+        starting_instruction: r
+        total_for_r: 261
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_21:
+        starting_instruction: r
+        total_for_r: 260
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_22:
+        starting_instruction: r
+        total_for_r: 259
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_23:
+        starting_instruction: r
+        total_for_r: 258
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_24:
+        starting_instruction: r
+        total_for_r: 257
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_25:
+        starting_instruction: r
+        total_for_r: 256
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_26:
+        starting_instruction: r
+        total_for_r: 255
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_27:
+        starting_instruction: r
+        total_for_r: 254
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_28:
+        starting_instruction: r
+        total_for_r: 253
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_29:
+        starting_instruction: r
+        total_for_r: 252
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_30:
+        starting_instruction: r
+        total_for_r: 251
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_31:
+        starting_instruction: r
+        total_for_r: 250
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_32:
+        starting_instruction: r
+        total_for_r: 249
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_33:
+        starting_instruction: r
+        total_for_r: 248
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_34:
+        starting_instruction: r
+        total_for_r: 247
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_35:
+        starting_instruction: r
+        total_for_r: 246
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_36:
+        starting_instruction: r
+        total_for_r: 245
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_37:
+        starting_instruction: r
+        total_for_r: 244
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_38:
+        starting_instruction: r
+        total_for_r: 243
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_39:
+        starting_instruction: r
+        total_for_r: 242
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_40:
+        starting_instruction: r
+        total_for_r: 241
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_41:
+        starting_instruction: r
+        total_for_r: 240
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_42:
+        starting_instruction: r
+        total_for_r: 239
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_43:
+        starting_instruction: r
+        total_for_r: 238
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_44:
+        starting_instruction: r
+        total_for_r: 237
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_45:
+        starting_instruction: r
+        total_for_r: 236
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_46:
+        starting_instruction: r
+        total_for_r: 235
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_47:
+        starting_instruction: r
+        total_for_r: 234
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_48:
+        starting_instruction: r
+        total_for_r: 233
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_49:
+        starting_instruction: r
+        total_for_r: 232
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_50:
+        starting_instruction: r
+        total_for_r: 231
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_51:
+        starting_instruction: r
+        total_for_r: 230
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_52:
+        starting_instruction: r
+        total_for_r: 229
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_53:
+        starting_instruction: r
+        total_for_r: 228
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_54:
+        starting_instruction: r
+        total_for_r: 227
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_55:
+        starting_instruction: r
+        total_for_r: 226
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_56:
+        starting_instruction: r
+        total_for_r: 225
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_57:
+        starting_instruction: r
+        total_for_r: 224
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_58:
+        starting_instruction: r
+        total_for_r: 223
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_59:
+        starting_instruction: r
+        total_for_r: 222
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_60:
+        starting_instruction: r
+        total_for_r: 221
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_61:
+        starting_instruction: r
+        total_for_r: 220
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_62:
+        starting_instruction: r
+        total_for_r: 219
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_63:
+        starting_instruction: r
+        total_for_r: 218
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_64:
+        starting_instruction: r
+        total_for_r: 217
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_65:
+        starting_instruction: r
+        total_for_r: 216
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_66:
+        starting_instruction: r
+        total_for_r: 215
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_67:
+        starting_instruction: r
+        total_for_r: 214
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_68:
+        starting_instruction: r
+        total_for_r: 213
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_69:
+        starting_instruction: r
+        total_for_r: 212
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_70:
+        starting_instruction: r
+        total_for_r: 211
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_71:
+        starting_instruction: r
+        total_for_r: 210
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_72:
+        starting_instruction: r
+        total_for_r: 209
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_73:
+        starting_instruction: r
+        total_for_r: 208
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_74:
+        starting_instruction: r
+        total_for_r: 207
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_75:
+        starting_instruction: r
+        total_for_r: 206
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_76:
+        starting_instruction: r
+        total_for_r: 205
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_77:
+        starting_instruction: r
+        total_for_r: 204
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_78:
+        starting_instruction: r
+        total_for_r: 203
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_79:
+        starting_instruction: r
+        total_for_r: 202
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_80:
+        starting_instruction: r
+        total_for_r: 201
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_81:
+        starting_instruction: r
+        total_for_r: 200
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_82:
+        starting_instruction: r
+        total_for_r: 199
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_83:
+        starting_instruction: r
+        total_for_r: 198
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_84:
+        starting_instruction: r
+        total_for_r: 197
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_85:
+        starting_instruction: r
+        total_for_r: 196
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_86:
+        starting_instruction: r
+        total_for_r: 195
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_87:
+        starting_instruction: r
+        total_for_r: 194
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_88:
+        starting_instruction: r
+        total_for_r: 193
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_89:
+        starting_instruction: r
+        total_for_r: 192
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_90:
+        starting_instruction: r
+        total_for_r: 191
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_91:
+        starting_instruction: r
+        total_for_r: 190
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_92:
+        starting_instruction: r
+        total_for_r: 189
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_93:
+        starting_instruction: r
+        total_for_r: 188
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_94:
+        starting_instruction: r
+        total_for_r: 187
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_95:
+        starting_instruction: r
+        total_for_r: 186
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_96:
+        starting_instruction: r
+        total_for_r: 185
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_97:
+        starting_instruction: r
+        total_for_r: 184
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_98:
+        starting_instruction: r
+        total_for_r: 183
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_99:
+        starting_instruction: r
+        total_for_r: 182
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_100:
+        starting_instruction: r
+        total_for_r: 181
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_101:
+        starting_instruction: r
+        total_for_r: 180
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_102:
+        starting_instruction: r
+        total_for_r: 179
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_103:
+        starting_instruction: r
+        total_for_r: 178
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_104:
+        starting_instruction: r
+        total_for_r: 177
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_105:
+        starting_instruction: r
+        total_for_r: 176
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_106:
+        starting_instruction: r
+        total_for_r: 175
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_107:
+        starting_instruction: r
+        total_for_r: 174
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_108:
+        starting_instruction: r
+        total_for_r: 173
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_109:
+        starting_instruction: r
+        total_for_r: 172
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_110:
+        starting_instruction: r
+        total_for_r: 171
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_111:
+        starting_instruction: r
+        total_for_r: 170
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_112:
+        starting_instruction: r
+        total_for_r: 169
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_113:
+        starting_instruction: r
+        total_for_r: 168
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_114:
+        starting_instruction: r
+        total_for_r: 167
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_115:
+        starting_instruction: r
+        total_for_r: 166
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_116:
+        starting_instruction: r
+        total_for_r: 165
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_117:
+        starting_instruction: r
+        total_for_r: 164
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_118:
+        starting_instruction: r
+        total_for_r: 163
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_119:
+        starting_instruction: r
+        total_for_r: 162
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_120:
+        starting_instruction: r
+        total_for_r: 161
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_121:
+        starting_instruction: r
+        total_for_r: 160
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_122:
+        starting_instruction: r
+        total_for_r: 159
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_123:
+        starting_instruction: r
+        total_for_r: 158
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_124:
+        starting_instruction: r
+        total_for_r: 157
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_125:
+        starting_instruction: r
+        total_for_r: 156
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_126:
+        starting_instruction: r
+        total_for_r: 155
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_127:
+        starting_instruction: r
+        total_for_r: 154
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_128:
+        starting_instruction: r
+        total_for_r: 153
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_129:
+        starting_instruction: r
+        total_for_r: 152
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_130:
+        starting_instruction: r
+        total_for_r: 151
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_131:
+        starting_instruction: r
+        total_for_r: 150
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_132:
+        starting_instruction: r
+        total_for_r: 149
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_133:
+        starting_instruction: r
+        total_for_r: 148
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_134:
+        starting_instruction: r
+        total_for_r: 147
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_135:
+        starting_instruction: r
+        total_for_r: 146
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_136:
+        starting_instruction: r
+        total_for_r: 145
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_137:
+        starting_instruction: r
+        total_for_r: 144
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_138:
+        starting_instruction: r
+        total_for_r: 143
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_139:
+        starting_instruction: r
+        total_for_r: 142
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_140:
+        starting_instruction: r
+        total_for_r: 141
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_141:
+        starting_instruction: r
+        total_for_r: 140
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_142:
+        starting_instruction: r
+        total_for_r: 139
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_143:
+        starting_instruction: r
+        total_for_r: 138
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_144:
+        starting_instruction: r
+        total_for_r: 137
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_145:
+        starting_instruction: r
+        total_for_r: 136
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_146:
+        starting_instruction: r
+        total_for_r: 135
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_147:
+        starting_instruction: r
+        total_for_r: 134
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_148:
+        starting_instruction: r
+        total_for_r: 133
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_149:
+        starting_instruction: r
+        total_for_r: 132
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_150:
+        starting_instruction: r
+        total_for_r: 131
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_151:
+        starting_instruction: r
+        total_for_r: 130
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_152:
+        starting_instruction: r
+        total_for_r: 129
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_153:
+        starting_instruction: r
+        total_for_r: 128
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_154:
+        starting_instruction: r
+        total_for_r: 127
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_155:
+        starting_instruction: r
+        total_for_r: 126
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_156:
+        starting_instruction: r
+        total_for_r: 125
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_157:
+        starting_instruction: r
+        total_for_r: 124
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_158:
+        starting_instruction: r
+        total_for_r: 123
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_159:
+        starting_instruction: r
+        total_for_r: 122
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_160:
+        starting_instruction: r
+        total_for_r: 121
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_161:
+        starting_instruction: r
+        total_for_r: 120
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_162:
+        starting_instruction: r
+        total_for_r: 119
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_163:
+        starting_instruction: r
+        total_for_r: 118
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_164:
+        starting_instruction: r
+        total_for_r: 117
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_165:
+        starting_instruction: r
+        total_for_r: 116
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_166:
+        starting_instruction: r
+        total_for_r: 115
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_167:
+        starting_instruction: r
+        total_for_r: 114
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_168:
+        starting_instruction: r
+        total_for_r: 113
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_169:
+        starting_instruction: r
+        total_for_r: 112
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_170:
+        starting_instruction: r
+        total_for_r: 111
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_171:
+        starting_instruction: r
+        total_for_r: 110
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_172:
+        starting_instruction: r
+        total_for_r: 109
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_173:
+        starting_instruction: r
+        total_for_r: 108
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_174:
+        starting_instruction: r
+        total_for_r: 107
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_175:
+        starting_instruction: r
+        total_for_r: 106
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_176:
+        starting_instruction: r
+        total_for_r: 105
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_177:
+        starting_instruction: r
+        total_for_r: 104
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_178:
+        starting_instruction: r
+        total_for_r: 103
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_179:
+        starting_instruction: r
+        total_for_r: 102
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_180:
+        starting_instruction: r
+        total_for_r: 101
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_181:
+        starting_instruction: r
+        total_for_r: 100
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_182:
+        starting_instruction: r
+        total_for_r: 99
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_183:
+        starting_instruction: r
+        total_for_r: 98
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_184:
+        starting_instruction: r
+        total_for_r: 97
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_185:
+        starting_instruction: r
+        total_for_r: 96
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_186:
+        starting_instruction: r
+        total_for_r: 95
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_187:
+        starting_instruction: r
+        total_for_r: 94
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_188:
+        starting_instruction: r
+        total_for_r: 93
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_189:
+        starting_instruction: r
+        total_for_r: 92
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_190:
+        starting_instruction: r
+        total_for_r: 91
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_191:
+        starting_instruction: r
+        total_for_r: 90
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_192:
+        starting_instruction: r
+        total_for_r: 89
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_193:
+        starting_instruction: r
+        total_for_r: 88
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_194:
+        starting_instruction: r
+        total_for_r: 87
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_195:
+        starting_instruction: r
+        total_for_r: 86
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_196:
+        starting_instruction: r
+        total_for_r: 85
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_197:
+        starting_instruction: r
+        total_for_r: 84
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_198:
+        starting_instruction: r
+        total_for_r: 83
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_199:
+        starting_instruction: r
+        total_for_r: 82
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_200:
+        starting_instruction: r
+        total_for_r: 81
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_201:
+        starting_instruction: r
+        total_for_r: 80
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_202:
+        starting_instruction: r
+        total_for_r: 79
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_203:
+        starting_instruction: r
+        total_for_r: 78
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_204:
+        starting_instruction: r
+        total_for_r: 77
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_205:
+        starting_instruction: r
+        total_for_r: 76
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_206:
+        starting_instruction: r
+        total_for_r: 75
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_207:
+        starting_instruction: r
+        total_for_r: 74
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_208:
+        starting_instruction: r
+        total_for_r: 73
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_209:
+        starting_instruction: r
+        total_for_r: 72
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_210:
+        starting_instruction: r
+        total_for_r: 71
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_211:
+        starting_instruction: r
+        total_for_r: 70
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_212:
+        starting_instruction: r
+        total_for_r: 69
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_213:
+        starting_instruction: r
+        total_for_r: 68
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_214:
+        starting_instruction: r
+        total_for_r: 67
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_215:
+        starting_instruction: r
+        total_for_r: 66
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_216:
+        starting_instruction: r
+        total_for_r: 65
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_217:
+        starting_instruction: r
+        total_for_r: 64
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_218:
+        starting_instruction: r
+        total_for_r: 63
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_219:
+        starting_instruction: r
+        total_for_r: 62
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_220:
+        starting_instruction: r
+        total_for_r: 61
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_221:
+        starting_instruction: r
+        total_for_r: 60
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_222:
+        starting_instruction: r
+        total_for_r: 59
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_223:
+        starting_instruction: r
+        total_for_r: 58
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_224:
+        starting_instruction: r
+        total_for_r: 57
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_225:
+        starting_instruction: r
+        total_for_r: 56
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_226:
+        starting_instruction: r
+        total_for_r: 55
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_227:
+        starting_instruction: r
+        total_for_r: 54
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_228:
+        starting_instruction: r
+        total_for_r: 53
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_229:
+        starting_instruction: r
+        total_for_r: 52
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_230:
+        starting_instruction: r
+        total_for_r: 51
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_231:
+        starting_instruction: r
+        total_for_r: 50
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_232:
+        starting_instruction: r
+        total_for_r: 49
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_233:
+        starting_instruction: r
+        total_for_r: 48
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_234:
+        starting_instruction: r
+        total_for_r: 47
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_235:
+        starting_instruction: r
+        total_for_r: 46
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_236:
+        starting_instruction: r
+        total_for_r: 45
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_237:
+        starting_instruction: r
+        total_for_r: 44
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_238:
+        starting_instruction: r
+        total_for_r: 43
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_239:
+        starting_instruction: r
+        total_for_r: 42
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_240:
+        starting_instruction: r
+        total_for_r: 41
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_241:
+        starting_instruction: r
+        total_for_r: 40
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_242:
+        starting_instruction: r
+        total_for_r: 39
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_243:
+        starting_instruction: r
+        total_for_r: 38
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_244:
+        starting_instruction: r
+        total_for_r: 37
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_245:
+        starting_instruction: r
+        total_for_r: 36
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_246:
+        starting_instruction: r
+        total_for_r: 35
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_247:
+        starting_instruction: r
+        total_for_r: 34
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_248:
+        starting_instruction: r
+        total_for_r: 33
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_249:
+        starting_instruction: r
+        total_for_r: 32
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_250:
+        starting_instruction: r
+        total_for_r: 31
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_251:
+        starting_instruction: r
+        total_for_r: 30
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_252:
+        starting_instruction: r
+        total_for_r: 29
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_253:
+        starting_instruction: r
+        total_for_r: 28
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_254:
+        starting_instruction: r
+        total_for_r: 27
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_255:
+        starting_instruction: r
+        total_for_r: 26
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_256:
+        starting_instruction: r
+        total_for_r: 25
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_257:
+        starting_instruction: r
+        total_for_r: 24
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_258:
+        starting_instruction: r
+        total_for_r: 23
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_259:
+        starting_instruction: r
+        total_for_r: 22
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_260:
+        starting_instruction: r
+        total_for_r: 21
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_261:
+        starting_instruction: r
+        total_for_r: 20
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_262:
+        starting_instruction: r
+        total_for_r: 19
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_263:
+        starting_instruction: r
+        total_for_r: 18
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_264:
+        starting_instruction: r
+        total_for_r: 17
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_265:
+        starting_instruction: r
+        total_for_r: 16
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_266:
+        starting_instruction: r
+        total_for_r: 15
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_267:
+        starting_instruction: r
+        total_for_r: 14
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_268:
+        starting_instruction: r
+        total_for_r: 13
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_269:
+        starting_instruction: r
+        total_for_r: 12
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_270:
+        starting_instruction: r
+        total_for_r: 11
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_271:
+        starting_instruction: r
+        total_for_r: 10
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_272:
+        starting_instruction: r
+        total_for_r: 9
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_273:
+        starting_instruction: r
+        total_for_r: 8
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_274:
+        starting_instruction: r
+        total_for_r: 7
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_275:
+        starting_instruction: r
+        total_for_r: 6
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_276:
+        starting_instruction: r
+        total_for_r: 5
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_277:
+        starting_instruction: r
+        total_for_r: 4
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_278:
+        starting_instruction: r
+        total_for_r: 3
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_279:
+        starting_instruction: r
+        total_for_r: 2
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_280:
+        starting_instruction: r
+        total_for_r: 1
+        going_to_instruction: r
+        distance_to_next_waypoint: 6
+      loop_281:
+        starting_instruction: r
+        total_for_r: 0
+        distance_to_next_waypoint: 5
+        setting_new_instruction_to: v
+      loop_282:
+        starting_instruction: v
+        total_for_v: 133
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_283:
+        starting_instruction: v
+        total_for_v: 132
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_284:
+        starting_instruction: v
+        total_for_v: 131
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_285:
+        starting_instruction: v
+        total_for_v: 130
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_286:
+        starting_instruction: v
+        total_for_v: 129
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_287:
+        starting_instruction: v
+        total_for_v: 128
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_288:
+        starting_instruction: v
+        total_for_v: 127
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_289:
+        starting_instruction: v
+        total_for_v: 126
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_290:
+        starting_instruction: v
+        total_for_v: 125
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_291:
+        starting_instruction: v
+        total_for_v: 124
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_292:
+        starting_instruction: v
+        total_for_v: 123
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_293:
+        starting_instruction: v
+        total_for_v: 122
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_294:
+        starting_instruction: v
+        total_for_v: 121
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_295:
+        starting_instruction: v
+        total_for_v: 120
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_296:
+        starting_instruction: v
+        total_for_v: 119
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_297:
+        starting_instruction: v
+        total_for_v: 118
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_298:
+        starting_instruction: v
+        total_for_v: 117
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_299:
+        starting_instruction: v
+        total_for_v: 116
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_300:
+        starting_instruction: v
+        total_for_v: 115
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_301:
+        starting_instruction: v
+        total_for_v: 114
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_302:
+        starting_instruction: v
+        total_for_v: 113
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_303:
+        starting_instruction: v
+        total_for_v: 112
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_304:
+        starting_instruction: v
+        total_for_v: 111
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_305:
+        starting_instruction: v
+        total_for_v: 110
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_306:
+        starting_instruction: v
+        total_for_v: 109
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_307:
+        starting_instruction: v
+        total_for_v: 108
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_308:
+        starting_instruction: v
+        total_for_v: 107
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_309:
+        starting_instruction: v
+        total_for_v: 106
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_310:
+        starting_instruction: v
+        total_for_v: 105
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_311:
+        starting_instruction: v
+        total_for_v: 104
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_312:
+        starting_instruction: v
+        total_for_v: 103
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_313:
+        starting_instruction: v
+        total_for_v: 102
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_314:
+        starting_instruction: v
+        total_for_v: 101
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_315:
+        starting_instruction: v
+        total_for_v: 100
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_316:
+        starting_instruction: v
+        total_for_v: 99
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_317:
+        starting_instruction: v
+        total_for_v: 98
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_318:
+        starting_instruction: v
+        total_for_v: 97
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_319:
+        starting_instruction: v
+        total_for_v: 96
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_320:
+        starting_instruction: v
+        total_for_v: 95
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_321:
+        starting_instruction: v
+        total_for_v: 94
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_322:
+        starting_instruction: v
+        total_for_v: 93
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_323:
+        starting_instruction: v
+        total_for_v: 92
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_324:
+        starting_instruction: v
+        total_for_v: 91
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_325:
+        starting_instruction: v
+        total_for_v: 90
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_326:
+        starting_instruction: v
+        total_for_v: 89
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_327:
+        starting_instruction: v
+        total_for_v: 88
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_328:
+        starting_instruction: v
+        total_for_v: 87
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_329:
+        starting_instruction: v
+        total_for_v: 86
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_330:
+        starting_instruction: v
+        total_for_v: 85
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_331:
+        starting_instruction: v
+        total_for_v: 84
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_332:
+        starting_instruction: v
+        total_for_v: 83
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_333:
+        starting_instruction: v
+        total_for_v: 82
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_334:
+        starting_instruction: v
+        total_for_v: 81
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_335:
+        starting_instruction: v
+        total_for_v: 80
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_336:
+        starting_instruction: v
+        total_for_v: 79
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_337:
+        starting_instruction: v
+        total_for_v: 78
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_338:
+        starting_instruction: v
+        total_for_v: 77
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_339:
+        starting_instruction: v
+        total_for_v: 76
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_340:
+        starting_instruction: v
+        total_for_v: 75
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_341:
+        starting_instruction: v
+        total_for_v: 74
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_342:
+        starting_instruction: v
+        total_for_v: 73
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_343:
+        starting_instruction: v
+        total_for_v: 72
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_344:
+        starting_instruction: v
+        total_for_v: 71
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_345:
+        starting_instruction: v
+        total_for_v: 70
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_346:
+        starting_instruction: v
+        total_for_v: 69
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_347:
+        starting_instruction: v
+        total_for_v: 68
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_348:
+        starting_instruction: v
+        total_for_v: 67
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_349:
+        starting_instruction: v
+        total_for_v: 66
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_350:
+        starting_instruction: v
+        total_for_v: 65
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_351:
+        starting_instruction: v
+        total_for_v: 64
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_352:
+        starting_instruction: v
+        total_for_v: 63
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_353:
+        starting_instruction: v
+        total_for_v: 62
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_354:
+        starting_instruction: v
+        total_for_v: 61
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_355:
+        starting_instruction: v
+        total_for_v: 60
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_356:
+        starting_instruction: v
+        total_for_v: 59
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_357:
+        starting_instruction: v
+        total_for_v: 58
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_358:
+        starting_instruction: v
+        total_for_v: 57
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_359:
+        starting_instruction: v
+        total_for_v: 56
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_360:
+        starting_instruction: v
+        total_for_v: 55
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_361:
+        starting_instruction: v
+        total_for_v: 54
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_362:
+        starting_instruction: v
+        total_for_v: 53
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_363:
+        starting_instruction: v
+        total_for_v: 52
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_364:
+        starting_instruction: v
+        total_for_v: 51
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_365:
+        starting_instruction: v
+        total_for_v: 50
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_366:
+        starting_instruction: v
+        total_for_v: 49
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_367:
+        starting_instruction: v
+        total_for_v: 48
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_368:
+        starting_instruction: v
+        total_for_v: 47
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_369:
+        starting_instruction: v
+        total_for_v: 46
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_370:
+        starting_instruction: v
+        total_for_v: 45
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_371:
+        starting_instruction: v
+        total_for_v: 44
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_372:
+        starting_instruction: v
+        total_for_v: 43
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_373:
+        starting_instruction: v
+        total_for_v: 42
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_374:
+        starting_instruction: v
+        total_for_v: 41
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_375:
+        starting_instruction: v
+        total_for_v: 40
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_376:
+        starting_instruction: v
+        total_for_v: 39
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_377:
+        starting_instruction: v
+        total_for_v: 38
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_378:
+        starting_instruction: v
+        total_for_v: 37
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_379:
+        starting_instruction: v
+        total_for_v: 36
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_380:
+        starting_instruction: v
+        total_for_v: 35
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_381:
+        starting_instruction: v
+        total_for_v: 34
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_382:
+        starting_instruction: v
+        total_for_v: 33
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_383:
+        starting_instruction: v
+        total_for_v: 32
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_384:
+        starting_instruction: v
+        total_for_v: 31
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_385:
+        starting_instruction: v
+        total_for_v: 30
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_386:
+        starting_instruction: v
+        total_for_v: 29
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_387:
+        starting_instruction: v
+        total_for_v: 28
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_388:
+        starting_instruction: v
+        total_for_v: 27
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_389:
+        starting_instruction: v
+        total_for_v: 26
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_390:
+        starting_instruction: v
+        total_for_v: 25
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_391:
+        starting_instruction: v
+        total_for_v: 24
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_392:
+        starting_instruction: v
+        total_for_v: 23
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_393:
+        starting_instruction: v
+        total_for_v: 22
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_394:
+        starting_instruction: v
+        total_for_v: 21
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_395:
+        starting_instruction: v
+        total_for_v: 20
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_396:
+        starting_instruction: v
+        total_for_v: 19
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_397:
+        starting_instruction: v
+        total_for_v: 18
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_398:
+        starting_instruction: v
+        total_for_v: 17
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_399:
+        starting_instruction: v
+        total_for_v: 16
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_400:
+        starting_instruction: v
+        total_for_v: 15
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_401:
+        starting_instruction: v
+        total_for_v: 14
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_402:
+        starting_instruction: v
+        total_for_v: 13
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_403:
+        starting_instruction: v
+        total_for_v: 12
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_404:
+        starting_instruction: v
+        total_for_v: 11
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_405:
+        starting_instruction: v
+        total_for_v: 10
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_406:
+        starting_instruction: v
+        total_for_v: 9
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_407:
+        starting_instruction: v
+        total_for_v: 8
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_408:
+        starting_instruction: v
+        total_for_v: 7
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_409:
+        starting_instruction: v
+        total_for_v: 6
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_410:
+        starting_instruction: v
+        total_for_v: 5
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_411:
+        starting_instruction: v
+        total_for_v: 4
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_412:
+        starting_instruction: v
+        total_for_v: 3
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_413:
+        starting_instruction: v
+        total_for_v: 2
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_414:
+        starting_instruction: v
+        total_for_v: 1
+        going_to_instruction: v
+        distance_to_next_waypoint: 6
+      loop_415:
+        starting_instruction: v
+        total_for_v: 0
+        distance_to_next_waypoint: 4
+        setting_new_instruction_to: g
+      loop_416:
+        starting_instruction: g
+        total_for_g: 152
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_417:
+        starting_instruction: g
+        total_for_g: 151
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_418:
+        starting_instruction: g
+        total_for_g: 150
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_419:
+        starting_instruction: g
+        total_for_g: 149
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_420:
+        starting_instruction: g
+        total_for_g: 148
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_421:
+        starting_instruction: g
+        total_for_g: 147
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_422:
+        starting_instruction: g
+        total_for_g: 146
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_423:
+        starting_instruction: g
+        total_for_g: 145
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_424:
+        starting_instruction: g
+        total_for_g: 144
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_425:
+        starting_instruction: g
+        total_for_g: 143
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_426:
+        starting_instruction: g
+        total_for_g: 142
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_427:
+        starting_instruction: g
+        total_for_g: 141
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_428:
+        starting_instruction: g
+        total_for_g: 140
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_429:
+        starting_instruction: g
+        total_for_g: 139
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_430:
+        starting_instruction: g
+        total_for_g: 138
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_431:
+        starting_instruction: g
+        total_for_g: 137
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_432:
+        starting_instruction: g
+        total_for_g: 136
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_433:
+        starting_instruction: g
+        total_for_g: 135
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_434:
+        starting_instruction: g
+        total_for_g: 134
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_435:
+        starting_instruction: g
+        total_for_g: 133
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_436:
+        starting_instruction: g
+        total_for_g: 132
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_437:
+        starting_instruction: g
+        total_for_g: 131
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_438:
+        starting_instruction: g
+        total_for_g: 130
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_439:
+        starting_instruction: g
+        total_for_g: 129
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_440:
+        starting_instruction: g
+        total_for_g: 128
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_441:
+        starting_instruction: g
+        total_for_g: 127
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_442:
+        starting_instruction: g
+        total_for_g: 126
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_443:
+        starting_instruction: g
+        total_for_g: 125
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_444:
+        starting_instruction: g
+        total_for_g: 124
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_445:
+        starting_instruction: g
+        total_for_g: 123
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_446:
+        starting_instruction: g
+        total_for_g: 122
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_447:
+        starting_instruction: g
+        total_for_g: 121
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_448:
+        starting_instruction: g
+        total_for_g: 120
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_449:
+        starting_instruction: g
+        total_for_g: 119
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_450:
+        starting_instruction: g
+        total_for_g: 118
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_451:
+        starting_instruction: g
+        total_for_g: 117
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_452:
+        starting_instruction: g
+        total_for_g: 116
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_453:
+        starting_instruction: g
+        total_for_g: 115
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_454:
+        starting_instruction: g
+        total_for_g: 114
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_455:
+        starting_instruction: g
+        total_for_g: 113
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_456:
+        starting_instruction: g
+        total_for_g: 112
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_457:
+        starting_instruction: g
+        total_for_g: 111
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_458:
+        starting_instruction: g
+        total_for_g: 110
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_459:
+        starting_instruction: g
+        total_for_g: 109
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_460:
+        starting_instruction: g
+        total_for_g: 108
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_461:
+        starting_instruction: g
+        total_for_g: 107
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_462:
+        starting_instruction: g
+        total_for_g: 106
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_463:
+        starting_instruction: g
+        total_for_g: 105
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_464:
+        starting_instruction: g
+        total_for_g: 104
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_465:
+        starting_instruction: g
+        total_for_g: 103
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_466:
+        starting_instruction: g
+        total_for_g: 102
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_467:
+        starting_instruction: g
+        total_for_g: 101
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_468:
+        starting_instruction: g
+        total_for_g: 100
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_469:
+        starting_instruction: g
+        total_for_g: 99
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_470:
+        starting_instruction: g
+        total_for_g: 98
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_471:
+        starting_instruction: g
+        total_for_g: 97
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_472:
+        starting_instruction: g
+        total_for_g: 96
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_473:
+        starting_instruction: g
+        total_for_g: 95
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_474:
+        starting_instruction: g
+        total_for_g: 94
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_475:
+        starting_instruction: g
+        total_for_g: 93
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_476:
+        starting_instruction: g
+        total_for_g: 92
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_477:
+        starting_instruction: g
+        total_for_g: 91
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_478:
+        starting_instruction: g
+        total_for_g: 90
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_479:
+        starting_instruction: g
+        total_for_g: 89
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_480:
+        starting_instruction: g
+        total_for_g: 88
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_481:
+        starting_instruction: g
+        total_for_g: 87
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_482:
+        starting_instruction: g
+        total_for_g: 86
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_483:
+        starting_instruction: g
+        total_for_g: 85
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_484:
+        starting_instruction: g
+        total_for_g: 84
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_485:
+        starting_instruction: g
+        total_for_g: 83
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_486:
+        starting_instruction: g
+        total_for_g: 82
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_487:
+        starting_instruction: g
+        total_for_g: 81
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_488:
+        starting_instruction: g
+        total_for_g: 80
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_489:
+        starting_instruction: g
+        total_for_g: 79
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_490:
+        starting_instruction: g
+        total_for_g: 78
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_491:
+        starting_instruction: g
+        total_for_g: 77
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_492:
+        starting_instruction: g
+        total_for_g: 76
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_493:
+        starting_instruction: g
+        total_for_g: 75
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_494:
+        starting_instruction: g
+        total_for_g: 74
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_495:
+        starting_instruction: g
+        total_for_g: 73
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_496:
+        starting_instruction: g
+        total_for_g: 72
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_497:
+        starting_instruction: g
+        total_for_g: 71
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_498:
+        starting_instruction: g
+        total_for_g: 70
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_499:
+        starting_instruction: g
+        total_for_g: 69
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_500:
+        starting_instruction: g
+        total_for_g: 68
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_501:
+        starting_instruction: g
+        total_for_g: 67
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_502:
+        starting_instruction: g
+        total_for_g: 66
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_503:
+        starting_instruction: g
+        total_for_g: 65
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_504:
+        starting_instruction: g
+        total_for_g: 64
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_505:
+        starting_instruction: g
+        total_for_g: 63
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_506:
+        starting_instruction: g
+        total_for_g: 62
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_507:
+        starting_instruction: g
+        total_for_g: 61
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_508:
+        starting_instruction: g
+        total_for_g: 60
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_509:
+        starting_instruction: g
+        total_for_g: 59
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_510:
+        starting_instruction: g
+        total_for_g: 58
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_511:
+        starting_instruction: g
+        total_for_g: 57
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_512:
+        starting_instruction: g
+        total_for_g: 56
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_513:
+        starting_instruction: g
+        total_for_g: 55
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_514:
+        starting_instruction: g
+        total_for_g: 54
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_515:
+        starting_instruction: g
+        total_for_g: 53
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_516:
+        starting_instruction: g
+        total_for_g: 52
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_517:
+        starting_instruction: g
+        total_for_g: 51
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_518:
+        starting_instruction: g
+        total_for_g: 50
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_519:
+        starting_instruction: g
+        total_for_g: 49
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_520:
+        starting_instruction: g
+        total_for_g: 48
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_521:
+        starting_instruction: g
+        total_for_g: 47
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_522:
+        starting_instruction: g
+        total_for_g: 46
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_523:
+        starting_instruction: g
+        total_for_g: 45
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_524:
+        starting_instruction: g
+        total_for_g: 44
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_525:
+        starting_instruction: g
+        total_for_g: 43
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_526:
+        starting_instruction: g
+        total_for_g: 42
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_527:
+        starting_instruction: g
+        total_for_g: 41
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_528:
+        starting_instruction: g
+        total_for_g: 40
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_529:
+        starting_instruction: g
+        total_for_g: 39
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_530:
+        starting_instruction: g
+        total_for_g: 38
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_531:
+        starting_instruction: g
+        total_for_g: 37
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_532:
+        starting_instruction: g
+        total_for_g: 36
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_533:
+        starting_instruction: g
+        total_for_g: 35
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_534:
+        starting_instruction: g
+        total_for_g: 34
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_535:
+        starting_instruction: g
+        total_for_g: 33
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_536:
+        starting_instruction: g
+        total_for_g: 32
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_537:
+        starting_instruction: g
+        total_for_g: 31
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_538:
+        starting_instruction: g
+        total_for_g: 30
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_539:
+        starting_instruction: g
+        total_for_g: 29
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_540:
+        starting_instruction: g
+        total_for_g: 28
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_541:
+        starting_instruction: g
+        total_for_g: 27
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_542:
+        starting_instruction: g
+        total_for_g: 26
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_543:
+        starting_instruction: g
+        total_for_g: 25
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_544:
+        starting_instruction: g
+        total_for_g: 24
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_545:
+        starting_instruction: g
+        total_for_g: 23
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_546:
+        starting_instruction: g
+        total_for_g: 22
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_547:
+        starting_instruction: g
+        total_for_g: 21
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_548:
+        starting_instruction: g
+        total_for_g: 20
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_549:
+        starting_instruction: g
+        total_for_g: 19
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_550:
+        starting_instruction: g
+        total_for_g: 18
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_551:
+        starting_instruction: g
+        total_for_g: 17
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_552:
+        starting_instruction: g
+        total_for_g: 16
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_553:
+        starting_instruction: g
+        total_for_g: 15
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_554:
+        starting_instruction: g
+        total_for_g: 14
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_555:
+        starting_instruction: g
+        total_for_g: 13
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_556:
+        starting_instruction: g
+        total_for_g: 12
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_557:
+        starting_instruction: g
+        total_for_g: 11
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_558:
+        starting_instruction: g
+        total_for_g: 10
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_559:
+        starting_instruction: g
+        total_for_g: 9
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_560:
+        starting_instruction: g
+        total_for_g: 8
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_561:
+        starting_instruction: g
+        total_for_g: 7
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_562:
+        starting_instruction: g
+        total_for_g: 6
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_563:
+        starting_instruction: g
+        total_for_g: 5
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_564:
+        starting_instruction: g
+        total_for_g: 4
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_565:
+        starting_instruction: g
+        total_for_g: 3
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_566:
+        starting_instruction: g
+        total_for_g: 2
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_567:
+        starting_instruction: g
+        total_for_g: 1
+        going_to_instruction: g
+        distance_to_next_waypoint: 6
+      loop_568:
+        starting_instruction: g
+        total_for_g: 0
+        distance_to_next_waypoint: 5
+        setting_new_instruction_to: y
+      loop_569:
+        starting_instruction: y
+        total_for_y: 211
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_570:
+        starting_instruction: y
+        total_for_y: 210
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_571:
+        starting_instruction: y
+        total_for_y: 209
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_572:
+        starting_instruction: y
+        total_for_y: 208
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_573:
+        starting_instruction: y
+        total_for_y: 207
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_574:
+        starting_instruction: y
+        total_for_y: 206
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_575:
+        starting_instruction: y
+        total_for_y: 205
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_576:
+        starting_instruction: y
+        total_for_y: 204
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_577:
+        starting_instruction: y
+        total_for_y: 203
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_578:
+        starting_instruction: y
+        total_for_y: 202
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_579:
+        starting_instruction: y
+        total_for_y: 201
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_580:
+        starting_instruction: y
+        total_for_y: 200
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_581:
+        starting_instruction: y
+        total_for_y: 199
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_582:
+        starting_instruction: y
+        total_for_y: 198
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_583:
+        starting_instruction: y
+        total_for_y: 197
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_584:
+        starting_instruction: y
+        total_for_y: 196
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_585:
+        starting_instruction: y
+        total_for_y: 195
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_586:
+        starting_instruction: y
+        total_for_y: 194
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_587:
+        starting_instruction: y
+        total_for_y: 193
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_588:
+        starting_instruction: y
+        total_for_y: 192
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_589:
+        starting_instruction: y
+        total_for_y: 191
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_590:
+        starting_instruction: y
+        total_for_y: 190
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_591:
+        starting_instruction: y
+        total_for_y: 189
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_592:
+        starting_instruction: y
+        total_for_y: 188
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_593:
+        starting_instruction: y
+        total_for_y: 187
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_594:
+        starting_instruction: y
+        total_for_y: 186
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_595:
+        starting_instruction: y
+        total_for_y: 185
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_596:
+        starting_instruction: y
+        total_for_y: 184
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_597:
+        starting_instruction: y
+        total_for_y: 183
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_598:
+        starting_instruction: y
+        total_for_y: 182
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_599:
+        starting_instruction: y
+        total_for_y: 181
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_600:
+        starting_instruction: y
+        total_for_y: 180
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_601:
+        starting_instruction: y
+        total_for_y: 179
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_602:
+        starting_instruction: y
+        total_for_y: 178
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_603:
+        starting_instruction: y
+        total_for_y: 177
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_604:
+        starting_instruction: y
+        total_for_y: 176
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_605:
+        starting_instruction: y
+        total_for_y: 175
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_606:
+        starting_instruction: y
+        total_for_y: 174
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_607:
+        starting_instruction: y
+        total_for_y: 173
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_608:
+        starting_instruction: y
+        total_for_y: 172
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_609:
+        starting_instruction: y
+        total_for_y: 171
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_610:
+        starting_instruction: y
+        total_for_y: 170
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_611:
+        starting_instruction: y
+        total_for_y: 169
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_612:
+        starting_instruction: y
+        total_for_y: 168
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_613:
+        starting_instruction: y
+        total_for_y: 167
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_614:
+        starting_instruction: y
+        total_for_y: 166
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_615:
+        starting_instruction: y
+        total_for_y: 165
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_616:
+        starting_instruction: y
+        total_for_y: 164
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_617:
+        starting_instruction: y
+        total_for_y: 163
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_618:
+        starting_instruction: y
+        total_for_y: 162
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_619:
+        starting_instruction: y
+        total_for_y: 161
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_620:
+        starting_instruction: y
+        total_for_y: 160
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_621:
+        starting_instruction: y
+        total_for_y: 159
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_622:
+        starting_instruction: y
+        total_for_y: 158
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_623:
+        starting_instruction: y
+        total_for_y: 157
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_624:
+        starting_instruction: y
+        total_for_y: 156
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_625:
+        starting_instruction: y
+        total_for_y: 155
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_626:
+        starting_instruction: y
+        total_for_y: 154
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_627:
+        starting_instruction: y
+        total_for_y: 153
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_628:
+        starting_instruction: y
+        total_for_y: 152
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_629:
+        starting_instruction: y
+        total_for_y: 151
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_630:
+        starting_instruction: y
+        total_for_y: 150
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_631:
+        starting_instruction: y
+        total_for_y: 149
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_632:
+        starting_instruction: y
+        total_for_y: 148
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_633:
+        starting_instruction: y
+        total_for_y: 147
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_634:
+        starting_instruction: y
+        total_for_y: 146
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_635:
+        starting_instruction: y
+        total_for_y: 145
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_636:
+        starting_instruction: y
+        total_for_y: 144
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_637:
+        starting_instruction: y
+        total_for_y: 143
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_638:
+        starting_instruction: y
+        total_for_y: 142
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_639:
+        starting_instruction: y
+        total_for_y: 141
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_640:
+        starting_instruction: y
+        total_for_y: 140
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_641:
+        starting_instruction: y
+        total_for_y: 139
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_642:
+        starting_instruction: y
+        total_for_y: 138
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_643:
+        starting_instruction: y
+        total_for_y: 137
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_644:
+        starting_instruction: y
+        total_for_y: 136
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_645:
+        starting_instruction: y
+        total_for_y: 135
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_646:
+        starting_instruction: y
+        total_for_y: 134
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_647:
+        starting_instruction: y
+        total_for_y: 133
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_648:
+        starting_instruction: y
+        total_for_y: 132
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_649:
+        starting_instruction: y
+        total_for_y: 131
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_650:
+        starting_instruction: y
+        total_for_y: 130
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_651:
+        starting_instruction: y
+        total_for_y: 129
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_652:
+        starting_instruction: y
+        total_for_y: 128
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_653:
+        starting_instruction: y
+        total_for_y: 127
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_654:
+        starting_instruction: y
+        total_for_y: 126
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_655:
+        starting_instruction: y
+        total_for_y: 125
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_656:
+        starting_instruction: y
+        total_for_y: 124
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_657:
+        starting_instruction: y
+        total_for_y: 123
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_658:
+        starting_instruction: y
+        total_for_y: 122
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_659:
+        starting_instruction: y
+        total_for_y: 121
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_660:
+        starting_instruction: y
+        total_for_y: 120
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_661:
+        starting_instruction: y
+        total_for_y: 119
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_662:
+        starting_instruction: y
+        total_for_y: 118
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_663:
+        starting_instruction: y
+        total_for_y: 117
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_664:
+        starting_instruction: y
+        total_for_y: 116
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_665:
+        starting_instruction: y
+        total_for_y: 115
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_666:
+        starting_instruction: y
+        total_for_y: 114
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_667:
+        starting_instruction: y
+        total_for_y: 113
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_668:
+        starting_instruction: y
+        total_for_y: 112
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_669:
+        starting_instruction: y
+        total_for_y: 111
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_670:
+        starting_instruction: y
+        total_for_y: 110
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_671:
+        starting_instruction: y
+        total_for_y: 109
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_672:
+        starting_instruction: y
+        total_for_y: 108
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_673:
+        starting_instruction: y
+        total_for_y: 107
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_674:
+        starting_instruction: y
+        total_for_y: 106
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_675:
+        starting_instruction: y
+        total_for_y: 105
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_676:
+        starting_instruction: y
+        total_for_y: 104
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_677:
+        starting_instruction: y
+        total_for_y: 103
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_678:
+        starting_instruction: y
+        total_for_y: 102
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_679:
+        starting_instruction: y
+        total_for_y: 101
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_680:
+        starting_instruction: y
+        total_for_y: 100
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_681:
+        starting_instruction: y
+        total_for_y: 99
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_682:
+        starting_instruction: y
+        total_for_y: 98
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_683:
+        starting_instruction: y
+        total_for_y: 97
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_684:
+        starting_instruction: y
+        total_for_y: 96
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_685:
+        starting_instruction: y
+        total_for_y: 95
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_686:
+        starting_instruction: y
+        total_for_y: 94
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_687:
+        starting_instruction: y
+        total_for_y: 93
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_688:
+        starting_instruction: y
+        total_for_y: 92
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_689:
+        starting_instruction: y
+        total_for_y: 91
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_690:
+        starting_instruction: y
+        total_for_y: 90
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_691:
+        starting_instruction: y
+        total_for_y: 89
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_692:
+        starting_instruction: y
+        total_for_y: 88
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_693:
+        starting_instruction: y
+        total_for_y: 87
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_694:
+        starting_instruction: y
+        total_for_y: 86
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_695:
+        starting_instruction: y
+        total_for_y: 85
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_696:
+        starting_instruction: y
+        total_for_y: 84
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_697:
+        starting_instruction: y
+        total_for_y: 83
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_698:
+        starting_instruction: y
+        total_for_y: 82
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_699:
+        starting_instruction: y
+        total_for_y: 81
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_700:
+        starting_instruction: y
+        total_for_y: 80
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_701:
+        starting_instruction: y
+        total_for_y: 79
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_702:
+        starting_instruction: y
+        total_for_y: 78
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_703:
+        starting_instruction: y
+        total_for_y: 77
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_704:
+        starting_instruction: y
+        total_for_y: 76
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_705:
+        starting_instruction: y
+        total_for_y: 75
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_706:
+        starting_instruction: y
+        total_for_y: 74
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_707:
+        starting_instruction: y
+        total_for_y: 73
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_708:
+        starting_instruction: y
+        total_for_y: 72
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_709:
+        starting_instruction: y
+        total_for_y: 71
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_710:
+        starting_instruction: y
+        total_for_y: 70
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_711:
+        starting_instruction: y
+        total_for_y: 69
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_712:
+        starting_instruction: y
+        total_for_y: 68
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_713:
+        starting_instruction: y
+        total_for_y: 67
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_714:
+        starting_instruction: y
+        total_for_y: 66
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_715:
+        starting_instruction: y
+        total_for_y: 65
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_716:
+        starting_instruction: y
+        total_for_y: 64
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_717:
+        starting_instruction: y
+        total_for_y: 63
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_718:
+        starting_instruction: y
+        total_for_y: 62
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_719:
+        starting_instruction: y
+        total_for_y: 61
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_720:
+        starting_instruction: y
+        total_for_y: 60
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_721:
+        starting_instruction: y
+        total_for_y: 59
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_722:
+        starting_instruction: y
+        total_for_y: 58
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_723:
+        starting_instruction: y
+        total_for_y: 57
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_724:
+        starting_instruction: y
+        total_for_y: 56
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_725:
+        starting_instruction: y
+        total_for_y: 55
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_726:
+        starting_instruction: y
+        total_for_y: 54
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_727:
+        starting_instruction: y
+        total_for_y: 53
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_728:
+        starting_instruction: y
+        total_for_y: 52
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_729:
+        starting_instruction: y
+        total_for_y: 51
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_730:
+        starting_instruction: y
+        total_for_y: 50
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_731:
+        starting_instruction: y
+        total_for_y: 49
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_732:
+        starting_instruction: y
+        total_for_y: 48
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_733:
+        starting_instruction: y
+        total_for_y: 47
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_734:
+        starting_instruction: y
+        total_for_y: 46
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_735:
+        starting_instruction: y
+        total_for_y: 45
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_736:
+        starting_instruction: y
+        total_for_y: 44
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_737:
+        starting_instruction: y
+        total_for_y: 43
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_738:
+        starting_instruction: y
+        total_for_y: 42
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_739:
+        starting_instruction: y
+        total_for_y: 41
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_740:
+        starting_instruction: y
+        total_for_y: 40
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_741:
+        starting_instruction: y
+        total_for_y: 39
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_742:
+        starting_instruction: y
+        total_for_y: 38
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_743:
+        starting_instruction: y
+        total_for_y: 37
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_744:
+        starting_instruction: y
+        total_for_y: 36
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_745:
+        starting_instruction: y
+        total_for_y: 35
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_746:
+        starting_instruction: y
+        total_for_y: 34
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_747:
+        starting_instruction: y
+        total_for_y: 33
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_748:
+        starting_instruction: y
+        total_for_y: 32
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_749:
+        starting_instruction: y
+        total_for_y: 31
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_750:
+        starting_instruction: y
+        total_for_y: 30
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_751:
+        starting_instruction: y
+        total_for_y: 29
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_752:
+        starting_instruction: y
+        total_for_y: 28
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_753:
+        starting_instruction: y
+        total_for_y: 27
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_754:
+        starting_instruction: y
+        total_for_y: 26
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_755:
+        starting_instruction: y
+        total_for_y: 25
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_756:
+        starting_instruction: y
+        total_for_y: 24
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_757:
+        starting_instruction: y
+        total_for_y: 23
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_758:
+        starting_instruction: y
+        total_for_y: 22
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_759:
+        starting_instruction: y
+        total_for_y: 21
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_760:
+        starting_instruction: y
+        total_for_y: 20
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_761:
+        starting_instruction: y
+        total_for_y: 19
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_762:
+        starting_instruction: y
+        total_for_y: 18
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_763:
+        starting_instruction: y
+        total_for_y: 17
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_764:
+        starting_instruction: y
+        total_for_y: 16
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_765:
+        starting_instruction: y
+        total_for_y: 15
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_766:
+        starting_instruction: y
+        total_for_y: 14
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_767:
+        starting_instruction: y
+        total_for_y: 13
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_768:
+        starting_instruction: y
+        total_for_y: 12
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_769:
+        starting_instruction: y
+        total_for_y: 11
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_770:
+        starting_instruction: y
+        total_for_y: 10
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_771:
+        starting_instruction: y
+        total_for_y: 9
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_772:
+        starting_instruction: y
+        total_for_y: 8
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_773:
+        starting_instruction: y
+        total_for_y: 7
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_774:
+        starting_instruction: y
+        total_for_y: 6
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_775:
+        starting_instruction: y
+        total_for_y: 5
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_776:
+        starting_instruction: y
+        total_for_y: 4
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_777:
+        starting_instruction: y
+        total_for_y: 3
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_778:
+        starting_instruction: y
+        total_for_y: 2
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_779:
+        starting_instruction: y
+        total_for_y: 1
+        going_to_instruction: y
+        distance_to_next_waypoint: 6
+      loop_780:
+        starting_instruction: y
+        total_for_y: 0
+        distance_to_next_waypoint: 5
+        setting_new_instruction_to: o
+      loop_781:
+        starting_instruction: o
+        total_for_o: 128
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_782:
+        starting_instruction: o
+        total_for_o: 127
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_783:
+        starting_instruction: o
+        total_for_o: 126
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_784:
+        starting_instruction: o
+        total_for_o: 125
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_785:
+        starting_instruction: o
+        total_for_o: 124
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_786:
+        starting_instruction: o
+        total_for_o: 123
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_787:
+        starting_instruction: o
+        total_for_o: 122
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_788:
+        starting_instruction: o
+        total_for_o: 121
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_789:
+        starting_instruction: o
+        total_for_o: 120
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_790:
+        starting_instruction: o
+        total_for_o: 119
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_791:
+        starting_instruction: o
+        total_for_o: 118
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_792:
+        starting_instruction: o
+        total_for_o: 117
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_793:
+        starting_instruction: o
+        total_for_o: 116
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_794:
+        starting_instruction: o
+        total_for_o: 115
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_795:
+        starting_instruction: o
+        total_for_o: 114
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_796:
+        starting_instruction: o
+        total_for_o: 113
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_797:
+        starting_instruction: o
+        total_for_o: 112
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_798:
+        starting_instruction: o
+        total_for_o: 111
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_799:
+        starting_instruction: o
+        total_for_o: 110
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_800:
+        starting_instruction: o
+        total_for_o: 109
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_801:
+        starting_instruction: o
+        total_for_o: 108
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_802:
+        starting_instruction: o
+        total_for_o: 107
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_803:
+        starting_instruction: o
+        total_for_o: 106
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_804:
+        starting_instruction: o
+        total_for_o: 105
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_805:
+        starting_instruction: o
+        total_for_o: 104
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_806:
+        starting_instruction: o
+        total_for_o: 103
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_807:
+        starting_instruction: o
+        total_for_o: 102
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_808:
+        starting_instruction: o
+        total_for_o: 101
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_809:
+        starting_instruction: o
+        total_for_o: 100
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_810:
+        starting_instruction: o
+        total_for_o: 99
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_811:
+        starting_instruction: o
+        total_for_o: 98
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_812:
+        starting_instruction: o
+        total_for_o: 97
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_813:
+        starting_instruction: o
+        total_for_o: 96
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_814:
+        starting_instruction: o
+        total_for_o: 95
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_815:
+        starting_instruction: o
+        total_for_o: 94
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_816:
+        starting_instruction: o
+        total_for_o: 93
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_817:
+        starting_instruction: o
+        total_for_o: 92
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_818:
+        starting_instruction: o
+        total_for_o: 91
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_819:
+        starting_instruction: o
+        total_for_o: 90
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_820:
+        starting_instruction: o
+        total_for_o: 89
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_821:
+        starting_instruction: o
+        total_for_o: 88
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_822:
+        starting_instruction: o
+        total_for_o: 87
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_823:
+        starting_instruction: o
+        total_for_o: 86
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_824:
+        starting_instruction: o
+        total_for_o: 85
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_825:
+        starting_instruction: o
+        total_for_o: 84
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_826:
+        starting_instruction: o
+        total_for_o: 83
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_827:
+        starting_instruction: o
+        total_for_o: 82
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_828:
+        starting_instruction: o
+        total_for_o: 81
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_829:
+        starting_instruction: o
+        total_for_o: 80
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_830:
+        starting_instruction: o
+        total_for_o: 79
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_831:
+        starting_instruction: o
+        total_for_o: 78
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_832:
+        starting_instruction: o
+        total_for_o: 77
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_833:
+        starting_instruction: o
+        total_for_o: 76
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_834:
+        starting_instruction: o
+        total_for_o: 75
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_835:
+        starting_instruction: o
+        total_for_o: 74
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_836:
+        starting_instruction: o
+        total_for_o: 73
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_837:
+        starting_instruction: o
+        total_for_o: 72
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_838:
+        starting_instruction: o
+        total_for_o: 71
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_839:
+        starting_instruction: o
+        total_for_o: 70
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_840:
+        starting_instruction: o
+        total_for_o: 69
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_841:
+        starting_instruction: o
+        total_for_o: 68
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_842:
+        starting_instruction: o
+        total_for_o: 67
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_843:
+        starting_instruction: o
+        total_for_o: 66
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_844:
+        starting_instruction: o
+        total_for_o: 65
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_845:
+        starting_instruction: o
+        total_for_o: 64
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_846:
+        starting_instruction: o
+        total_for_o: 63
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_847:
+        starting_instruction: o
+        total_for_o: 62
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_848:
+        starting_instruction: o
+        total_for_o: 61
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_849:
+        starting_instruction: o
+        total_for_o: 60
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_850:
+        starting_instruction: o
+        total_for_o: 59
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_851:
+        starting_instruction: o
+        total_for_o: 58
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_852:
+        starting_instruction: o
+        total_for_o: 57
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_853:
+        starting_instruction: o
+        total_for_o: 56
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_854:
+        starting_instruction: o
+        total_for_o: 55
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_855:
+        starting_instruction: o
+        total_for_o: 54
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_856:
+        starting_instruction: o
+        total_for_o: 53
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_857:
+        starting_instruction: o
+        total_for_o: 52
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_858:
+        starting_instruction: o
+        total_for_o: 51
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_859:
+        starting_instruction: o
+        total_for_o: 50
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_860:
+        starting_instruction: o
+        total_for_o: 49
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_861:
+        starting_instruction: o
+        total_for_o: 48
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_862:
+        starting_instruction: o
+        total_for_o: 47
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_863:
+        starting_instruction: o
+        total_for_o: 46
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_864:
+        starting_instruction: o
+        total_for_o: 45
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_865:
+        starting_instruction: o
+        total_for_o: 44
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_866:
+        starting_instruction: o
+        total_for_o: 43
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_867:
+        starting_instruction: o
+        total_for_o: 42
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_868:
+        starting_instruction: o
+        total_for_o: 41
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_869:
+        starting_instruction: o
+        total_for_o: 40
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_870:
+        starting_instruction: o
+        total_for_o: 39
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_871:
+        starting_instruction: o
+        total_for_o: 38
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_872:
+        starting_instruction: o
+        total_for_o: 37
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_873:
+        starting_instruction: o
+        total_for_o: 36
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_874:
+        starting_instruction: o
+        total_for_o: 35
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_875:
+        starting_instruction: o
+        total_for_o: 34
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_876:
+        starting_instruction: o
+        total_for_o: 33
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_877:
+        starting_instruction: o
+        total_for_o: 32
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_878:
+        starting_instruction: o
+        total_for_o: 31
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_879:
+        starting_instruction: o
+        total_for_o: 30
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_880:
+        starting_instruction: o
+        total_for_o: 29
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_881:
+        starting_instruction: o
+        total_for_o: 28
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_882:
+        starting_instruction: o
+        total_for_o: 27
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_883:
+        starting_instruction: o
+        total_for_o: 26
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_884:
+        starting_instruction: o
+        total_for_o: 25
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_885:
+        starting_instruction: o
+        total_for_o: 24
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_886:
+        starting_instruction: o
+        total_for_o: 23
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_887:
+        starting_instruction: o
+        total_for_o: 22
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_888:
+        starting_instruction: o
+        total_for_o: 21
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_889:
+        starting_instruction: o
+        total_for_o: 20
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_890:
+        starting_instruction: o
+        total_for_o: 19
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_891:
+        starting_instruction: o
+        total_for_o: 18
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_892:
+        starting_instruction: o
+        total_for_o: 17
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_893:
+        starting_instruction: o
+        total_for_o: 16
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_894:
+        starting_instruction: o
+        total_for_o: 15
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_895:
+        starting_instruction: o
+        total_for_o: 14
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_896:
+        starting_instruction: o
+        total_for_o: 13
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_897:
+        starting_instruction: o
+        total_for_o: 12
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_898:
+        starting_instruction: o
+        total_for_o: 11
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_899:
+        starting_instruction: o
+        total_for_o: 10
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_900:
+        starting_instruction: o
+        total_for_o: 9
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_901:
+        starting_instruction: o
+        total_for_o: 8
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_902:
+        starting_instruction: o
+        total_for_o: 7
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_903:
+        starting_instruction: o
+        total_for_o: 6
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_904:
+        starting_instruction: o
+        total_for_o: 5
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_905:
+        starting_instruction: o
+        total_for_o: 4
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_906:
+        starting_instruction: o
+        total_for_o: 3
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_907:
+        starting_instruction: o
+        total_for_o: 2
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_908:
+        starting_instruction: o
+        total_for_o: 1
+        going_to_instruction: o
+        distance_to_next_waypoint: 6
+      loop_909:
+        starting_instruction: o
+        total_for_o: 0
+        distance_to_next_waypoint: 0
+        setting_new_instruction_to: o
+    final-answer: 5443
