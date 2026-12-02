@@ -23,3 +23,14 @@ append_puzzle_answer_to_yaml(1,1,"product of top three ids",puzzle_input,
                                 ],
                               "product-of-top-3-ids": puzzle_input } )
 
+least_common_ids = dict(id_counts.most_common()[:-4:-1])
+
+puzzle_input = math.prod(least_common_ids.keys())
+
+append_puzzle_answer_to_yaml(1,2,"product of bottom three ids", puzzle_input,
+                             { "list-of-ids": "y2026/d1/contraption_ids.json",
+                               "bottom-3-ids": [
+                                    {"id": id, "count": count}
+                                    for id, count in least_common_ids.items()
+                                ],
+                              "product-of-bottom-3-ids": puzzle_input } )

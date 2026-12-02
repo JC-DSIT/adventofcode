@@ -15,3 +15,16 @@ day-1:
         count: 6
       product-of-top-3-ids: 261880080
     final-answer: 261880080
+  part-2:
+    question: product of bottom three ids
+    show-your-working:
+      list-of-ids: y2026/d1/contraption_ids.json
+      bottom-3-ids:
+      - id: 319
+        count: 1
+      - id: 407
+        count: 1
+      - id: 619
+        count: 2
+      product-of-bottom-3-ids: 80366627
+    final-answer: 80366627
