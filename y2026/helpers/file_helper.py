@@ -1,0 +1,35 @@
+from typing import Any
+
+import yaml
+answers_file = "y2026/answers.yaml"
+
+def append_puzzle_answer_to_yaml(day: int, part: int, question: str, final_answer: Any, workings: dict):
+
+        answers_yaml = get_answers_dict_from_yaml()
+
+        structured_day = f"day-{day}"
+        structured_part = f"part-{part}"
+
+        if structured_day not in answers_yaml:
+            answers_yaml[structured_day] = {}
+
+        if structured_part not in answers_yaml[structured_day]:
+            answers_yaml[structured_day][structured_part] = {}
+
+
+
+        answers_yaml[structured_day][structured_part] = {
+            "question": question,
+            "show-your-working": workings,
+            "final-answer": final_answer
+        }
+
+        with open(answers_file, "w") as file:
+            yaml.safe_dump(answers_yaml, file, sort_keys=False)
+
+            print(f"Results appended to : {answers_file}")
+
+
+def get_answers_dict_from_yaml() -> dict:
+    with open(answers_file, "r") as file:
+        return yaml.load(file, Loader=yaml.FullLoader)

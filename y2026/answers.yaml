@@ -1,0 +1,17 @@
+game: Advent of code 2026
+player: Pappa Carr
+answers: null
+day-1:
+  part-1:
+    question: product of top three ids
+    show-your-working:
+      list-of-ids: y2026/d1/contraption_ids.json
+      top-3-ids:
+      - id: 383
+        count: 7
+      - id: 924
+        count: 6
+      - id: 740
+        count: 6
+      product-of-top-3-ids: 261880080
+    final-answer: 261880080
