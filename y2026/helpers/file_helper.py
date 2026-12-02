@@ -3,7 +3,7 @@ from typing import Any
 import yaml
 answers_file = "y2026/answers.yaml"
 
-def append_puzzle_answer_to_yaml(day: int, part: int, question: str, final_answer: Any, workings: dict):
+def append_puzzle_answer_to_yaml(day: int, part: int, question: str, final_answer: Any, workings: dict | list):
 
         answers_yaml = get_answers_dict_from_yaml()
 
