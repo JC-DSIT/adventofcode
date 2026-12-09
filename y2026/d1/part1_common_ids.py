@@ -2,13 +2,9 @@ import json
 from collections import Counter
 import math
 
-from y2026.helpers.file_helper import append_puzzle_answer_to_yaml
+from y2026.helpers.file_helper import *
 
-with open("y2026/d1/contraption_ids.json") as file:
-    ids = json.load(file)
-
-    file.close()
-
+ids = get_puzzle_input_from_file("y2026/d1/contraption_ids.json")
 id_counts = Counter(ids)
 
 top_three_ids = dict(id_counts.most_common(3))

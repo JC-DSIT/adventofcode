@@ -1,8 +1,7 @@
-from y2026.helpers.file_helper import append_puzzle_answer_to_yaml
+from y2026.helpers.file_helper import *
 
-with open("y2026/d3/map.txt", "r") as file:
-    map_grid = [line.strip() for line in file]
 
+map_grid = get_puzzle_input_from_file("y2026/d3/map.txt")
 
 
 def count_squares(grid):
