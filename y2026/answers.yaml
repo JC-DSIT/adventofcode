@@ -7312,3 +7312,14 @@ day-2:
         distance_to_next_waypoint: 0
         setting_new_instruction_to: o
     final-answer: 5443
+day-3:
+  part-1:
+    question: How many squares does the map contain?
+    show-your-working:
+      truth: For this one I struggled so had to ask co-pilot to walk me through it.
+    final-answer: 327
+  part-2:
+    question: How many squares at any rotation does the map contain?
+    show-your-working:
+      truth: For this one I struggled so had to ask co-pilot to walk me through it.
+    final-answer: 1242
