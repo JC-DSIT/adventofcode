@@ -12,15 +12,15 @@ def append_puzzle_answer_to_yaml(day: int, part: int, question: str, final_answe
         structured_day = f"day-{day}"
         structured_part = f"part-{part}"
 
-        if structured_day not in answers_yaml:
-            answers_yaml[structured_day] = {}
+        if structured_day not in answers_yaml["answers"]:
+            answers_yaml["answers"][structured_day] = {}
 
-        if structured_part not in answers_yaml[structured_day]:
-            answers_yaml[structured_day][structured_part] = {}
+        if structured_part not in answers_yaml["answers"][structured_day]:
+            answers_yaml["answers"][structured_day][structured_part] = {}
 
 
 
-        answers_yaml[structured_day][structured_part] = {
+        answers_yaml["answers"][structured_day][structured_part] = {
             "question": question,
             "show-your-working": workings,
             "final-answer": final_answer
